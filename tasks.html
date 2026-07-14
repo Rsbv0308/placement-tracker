@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Daily Tasks</title>
+
+<link rel="stylesheet" href="./tasks.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h2>🎯 Placement Tracker</h2>
+
+<nav>
+
+<a href="index.html">Dashboard</a>
+<a href="tasks.html">Tasks</a>
+<a href="companies.html">Companies</a>
+<a href="resume.html">Resume</a>
+<a href="notes.html">Notes</a>
+<a href="interview.html">Interview</a>
+<a href="profile.html">Profile</a>
+
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>📚 Daily Tasks</h1>
+
+<div class="addTask">
+
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a new task">
+
+    <button id="addBtn">
+        Add Task
+    </button>
+
+</div>
+
+<input
+    type="text"
+    id="searchTask"
+    placeholder="🔍 Search Task">
+
+<div class="progressBox">
+
+    <div class="progressBar">
+
+        <div class="progress" id="progress"></div>
+
+    </div>
+
+    <p id="percentage">0%</p>
+
+</div>
+
+<div id="taskList">
+
+</div>
+<script src="./tasks.js"></script>
+
+</body>
+
+</html>
